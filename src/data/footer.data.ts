@@ -2,7 +2,6 @@ import FacebookIcon from "@/components/icons/FacebookIcon";
 import GithubIcon from "@/components/icons/GithubIcon";
 import InstagramIcon from "@/components/icons/InstagramIcon";
 import LinkedinIcon from "@/components/icons/LinkedinIcon";
-import TwitterIcon from "@/components/icons/TwitterIcon";
 import type { SocialLink } from "@/types";
 import { Mail } from "lucide-react";
 
@@ -31,10 +30,5 @@ export const socialLinks: SocialLink[] = [
         label: "Instagram",
         href: "https://www.instagram.com/marcxmann/",
         icon: InstagramIcon
-    },
-    {
-        label: "Twitter",
-        href: "https://x.com/marc_jhey",
-        icon: TwitterIcon
     }
 ];
